@@ -1,5 +1,24 @@
-# 💫 About Me:
-🔭 I’m currently building scalable web applications and RESTful APIs using Laravel, Node.js, React.js, and Vue.js<br>👯 I’m open to collaborating on innovative SaaS products, scalable platforms, and open-source initiatives<br>🤝 I’m looking for support with system design, cloud architecture, and performance optimization at scale<br>🌱 I’m continuously learning advanced backend engineering, microservices, DevOps (AWS), and modern frontend architecture<br>💬 Ask me about full-stack development (Laravel / Node.js / React), API design, database optimization, and system architecture<br>⚡ Fun fact I enjoy turning complex problems into clean, maintainable, and scalable solutions
+## 💫 About Me
+
+- 🔭 Building scalable web applications and RESTful APIs.
+- 💻 Tech Stack: **Laravel • PHP • Node.js • React.js • Vue.js • JavaScript • TypeScript**
+- ☁️ Exploring **AWS, Docker, DevOps, Microservices, and System Design**
+- 🤝 Open to collaborating on **SaaS, enterprise applications, and open-source projects**
+- 💬 Ask me about **Laravel, Node.js, React.js, Vue.js, REST APIs, MySQL, PostgreSQL, Redis, and System Architecture**
+- 🚀 Passionate about writing clean, maintainable, and scalable code.
+- ⚡ Fun Fact: I enjoy solving complex engineering challenges with simple, elegant solutions.
+
+### 🚀 Tech Stack
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 
 ## 🌐 Socials:
